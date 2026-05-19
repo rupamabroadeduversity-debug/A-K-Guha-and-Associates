@@ -22,7 +22,7 @@ const Hero = () => {
           >
             <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white shadow-sm border border-stone-200 mb-6 text-xs font-bold text-amber-700 tracking-wider uppercase font-heading">
               <Sparkles className="w-4 h-4 text-amber-500 animate-pulse" />
-              <span>Celebrating 20+ Years of Design Legacy</span>
+              <span>Celebrating 14+ Years of Design Excellence</span>
             </div>
 
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-extrabold text-stone-900 leading-tight mb-6 font-heading">
@@ -34,7 +34,7 @@ const Hero = () => {
             </h1>
 
             <p className="text-base md:text-lg text-stone-600 mb-8 max-w-xl mx-auto lg:mx-0 leading-relaxed">
-              For over two decades, Bidhan Sutradhar and the team at <strong>BS Decor Interiors</strong> have transformed residential flats and commercial offices in Baguihati, Kolkata into refined, custom-built sanctuaries.
+              Since {businessDetails.established}, {businessDetails.founder} and the team at <strong>{businessDetails.name}</strong> have transformed residential flats and commercial offices in {businessDetails.address}, Kolkata into refined, custom-built sanctuaries.
             </p>
 
             {/* Hyperlocal Trust Triggers */}
@@ -80,9 +80,9 @@ const Hero = () => {
                 <span className="ml-1 font-bold text-stone-700">5.0 Star Rated</span>
               </div>
               <span className="text-stone-300">|</span>
-              <span>Kolkata &amp; VIP Road Specialist</span>
+              <span>Kolkata &amp; {businessDetails.address} Specialist</span>
               <span className="text-stone-300">|</span>
-              <span>Est. 2003</span>
+              <span>Est. {businessDetails.established}</span>
             </div>
           </motion.div>
 
@@ -124,7 +124,7 @@ const Hero = () => {
               transition={{ duration: 0.5, delay: 0.6 }}
               className="absolute -top-6 -right-4 bg-amber-600 text-white rounded-2xl p-4 shadow-xl hidden md:block border-2 border-white"
             >
-              <p className="text-xl font-extrabold font-heading">20+ Years</p>
+              <p className="text-xl font-extrabold font-heading">14+ Years</p>
               <p className="text-xs font-semibold opacity-90">Design Excellence</p>
             </motion.div>
           </motion.div>

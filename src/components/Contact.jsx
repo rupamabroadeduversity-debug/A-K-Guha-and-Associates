@@ -27,7 +27,7 @@ const Contact = () => {
 
     // Format WhatsApp message text
     const waText = encodeURIComponent(
-      `Hi BS Decor Interiors,\n\n` +
+      `Hi ${businessDetails.name},\n\n` +
       `I would like to book a free design consultation. Here are my details:\n` +
       `• Name: ${formData.name}\n` +
       `• Phone: ${formData.phone}\n` +
@@ -55,7 +55,7 @@ const Contact = () => {
             Book a Free Design Consultation
           </h3>
           <p className="text-stone-600 leading-relaxed font-sans text-sm md:text-base max-w-xl mx-auto">
-            Ready to remodel your kitchen, flat, or commercial space? Fill out the form to lock in a consultation with founder Bidhan Sutradhar.
+            Ready to remodel your space? Fill out the form to lock in a consultation with founder {businessDetails.founder}.
           </p>
         </div>
 
@@ -80,7 +80,7 @@ const Contact = () => {
                   >
                     {businessDetails.phone}
                   </a>
-                  <p className="text-xs text-stone-500 mt-0.5">Reach Bidhan Sutradhar directly for inquiries.</p>
+                  <p className="text-xs text-stone-500 mt-0.5">Reach {businessDetails.founder} directly for inquiries.</p>
                 </div>
               </div>
 
@@ -110,7 +110,7 @@ const Contact = () => {
                   <h4 className="text-base font-bold text-stone-900 font-heading mb-0.5">Our Location</h4>
                   <p className="text-stone-700 text-sm font-semibold">{businessDetails.address}</p>
                   <p className="text-stone-600 text-xs">{businessDetails.city}</p>
-                  <p className="text-xs text-stone-500 mt-0.5">VIP Road Corridor, Kolkata</p>
+                  <p className="text-xs text-stone-500 mt-0.5">{businessDetails.address} area, Kolkata</p>
                 </div>
               </div>
 
@@ -131,14 +131,14 @@ const Contact = () => {
             {/* Map Embed */}
             <div className="h-64 rounded-3xl overflow-hidden shadow-md border border-stone-200 bg-stone-100">
               <iframe
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14732.185675841077!2d88.42398545!3d22.6147285!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a0275cc1f2db76b%3A0xe5a3c220f8cfc3b3!2sBaguiati%2C%20Kolkata%2C%20West%20Bengal!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin"
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14728.329864273294!2d88.41113038676239!3d22.641398863640277!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39f89e248b17adab%3A0x6b6c0e5a8fb48398!2sDum%20Dum%2C%20Kolkata%2C%20West%20Bengal!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin"
                 width="100%"
                 height="100%"
                 style={{ border: 0 }}
                 allowFullScreen=""
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"
-                title="BS Decor Interiors, Baguihati, Kolkata"
+                title={`${businessDetails.name}, ${businessDetails.address}, Kolkata`}
               ></iframe>
             </div>
 

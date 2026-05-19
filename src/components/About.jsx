@@ -22,7 +22,7 @@ const About = () => {
             transition={{ duration: 0.6 }}
           >
             <h2 className="text-amber-500 font-bold tracking-widest uppercase mb-3 text-xs font-heading">
-              CRAFTING SINCE 2003
+              CRAFTING SINCE {businessDetails.established}
             </h2>
             <h3 className="text-3xl md:text-5xl font-extrabold mb-6 leading-tight font-heading">
               Our Legacy of <br />
@@ -32,7 +32,7 @@ const About = () => {
             </h3>
 
             <p className="text-stone-300 text-base md:text-lg mb-6 leading-relaxed">
-              Founder <strong className="text-white">{businessDetails.founder}</strong> started BS Decor Interiors in Baguihati, Kolkata, with a single promise: to offer premium, durable residential and commercial interior solutions with absolute material honesty.
+              Founder <strong className="text-white">{businessDetails.founder}</strong> started {businessDetails.name} in {businessDetails.address}, Kolkata, with a single promise: to offer premium, durable residential and commercial interior solutions with absolute material honesty.
             </p>
 
             <p className="text-stone-400 text-sm md:text-base mb-8 leading-relaxed">
@@ -78,14 +78,14 @@ const About = () => {
 
             {/* Stats Card */}
             <div className="absolute -bottom-8 -left-6 rounded-2xl p-6 hidden md:block bg-amber-600 shadow-2xl border border-amber-500">
-              <div className="text-white font-black text-4xl mb-1 font-heading">20+ <span className="text-lg font-bold block md:inline">Years</span></div>
+              <div className="text-white font-black text-4xl mb-1 font-heading">14+ <span className="text-lg font-bold block md:inline">Years</span></div>
               <div className="text-amber-100 text-xs font-semibold uppercase tracking-wider">Trusted in Kolkata</div>
             </div>
 
             {/* Second accent card */}
             <div className="absolute -top-6 -right-4 rounded-2xl p-4 hidden md:block bg-stone-900/90 backdrop-blur border border-white/10 shadow-xl">
               <div className="text-amber-500 text-xs font-bold uppercase tracking-wider">In-House Manufacturing</div>
-              <div className="text-white font-bold text-base font-heading mt-1">Baguihati Workshop</div>
+              <div className="text-white font-bold text-base font-heading mt-1">{businessDetails.address} Workshop</div>
               <div className="text-stone-400 text-xs mt-0.5">Custom woodworking, sizing &amp; polishing</div>
             </div>
           </motion.div>

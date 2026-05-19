@@ -33,7 +33,7 @@ const Portfolio = () => {
           
           <div className="flex items-center gap-2 px-5 py-3 rounded-xl bg-stone-800 border border-stone-700 text-stone-300 text-sm font-semibold self-start lg:self-auto font-heading">
             <LayoutGrid size={16} className="text-amber-500" />
-            <span>Kolkata · Salt Lake · VIP Road · Newtown</span>
+            <span>Kolkata · Dum Dum · Salt Lake · Newtown</span>
           </div>
         </div>
 

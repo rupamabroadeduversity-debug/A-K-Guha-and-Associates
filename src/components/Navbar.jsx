@@ -26,11 +26,11 @@ const Navbar = () => {
               <Sparkles size={20} className="animate-pulse" />
             </div>
             <div className="leading-tight">
-              <span className="font-heading font-extrabold text-xl tracking-tight block text-stone-900">
-                BS DECOR
+              <span className="font-heading font-extrabold text-lg md:text-xl tracking-tight block text-stone-900 uppercase">
+                {businessDetails.name}
               </span>
               <span className="text-[10px] text-amber-600 font-bold uppercase tracking-widest block">
-                Interiors · Since 2003
+                Interiors · Since {businessDetails.established}
               </span>
             </div>
           </div>
